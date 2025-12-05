@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk - Toko Sepatu Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="brand">
+        <img src="logo1.jfif" alt="Logo Toko">
+        <h1>Toko Sepatu Online</h1>
+    </div>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="#" id="cart-icon">🛒</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+
+    <section class="products">
+        <div class="card">
+            <img src="nike spt.jpeg" alt="Sepatu Nike">
+            <h3>Sepatu Nike</h3>
+            <p class="price">399000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="spt adi.jfif" alt="Sepatu Adidas">
+            <h3>Sepatu Adidas</h3>
+            <p class="price">355000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="puma2.jfif" alt="Sepatu Puma">
+            <h3>Sepatu Puma</h3>
+            <p class="price">389000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="nb1.jfif" alt="Sepatu New Balance">
+            <h3>Sepatu New Balance</h3>
+            <p class="price">135000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="spt prada.jfif" alt="Sepatu Prada">
+            <h3>Sepatu Prada</h3>
+            <p class="price">470000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="spt jimmy.jpg" alt="Sepatu Jimmy Choo">
+            <h3>Sepatu Jimmy Choo</h3>
+            <p class="price">199000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="spt cl.jpg" alt="Sepatu Cole Haan">
+            <h3>Sepatu Cole Haan</h3>
+            <p class="price">410000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="spt lv.jfif" alt="Sepatu Louis Vittoon">
+            <h3>Sepatu Louis Vittoon</h3>
+            <p class="price">480000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="spt dior.jpg" alt="Sepatu Dior">
+            <h3>Sepatu Dior</h3>
+            <p class="price">799000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="spt guci.jfif" alt="Sepatu Gucci">
+            <h3>Sepatu Gucci</h3>
+            <p class="price">460000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="spt vans.jfif" alt="Sepatu Vans">
+            <h3>Sepatu Vans</h3>
+            <p class="price">899000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+        <div class="card">
+            <img src="70s.jfif" alt="Sepatu Converse">
+            <h3>Sepatu Converse</h3>
+            <p class="price">300000</p>
+            <button class="btn btn-primary add-cart">Tambah ke Keranjang</button>
+        </div>
+    </section>
+
+    <aside class="sidebar">
+        <div class="cart" id="cart">
+            <h2></h2>
+            <div class="cart-list">
+                <p class="small empty">Keranjang masih kosong</p>
+            </div>
+            <div class="total">
+                <span>Total:</span>
+                <span class="total-harga">Rp 0</span>
+            </div>
+
+            <form class="order">
+                <h2>Form Pemesanan</h2>
+                <div class="form-row">
+                    <label>Nama Lengkap</label>
+                    <input type="text" id="nama" required>
+                </div>
+                <div class="form-row">
+                    <label>No. Telepon</label>
+                    <input type="tel" id="telp" required>
+                </div>
+                <div class="form-row">
+                    <label>Alamat</label>
+                    <textarea id="alamat" required></textarea>
+                </div>
+                <button type="submit">Kirim Pesanan via WhatsApp</button>
+            </form>
+        </div>
+    </aside>
+
+</div>
+
+<footer>
+    <p>© 2025 Toko Sepatu Online</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

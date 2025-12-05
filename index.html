@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Sepatu Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+<!-- HEADER -->
+<header class="header">
+    <div class="brand">
+        <img src="logo1.jfif" alt="Logo Toko">
+        <h1>Toko Sepatu</h1>
+    </div>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="#" id="cart-btn">🛒</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- LANDING PAGE SLIDER -->
+<section class="landing-slider">
+
+    <!-- Slide 1 -->
+    <div class="slide active">
+        <div class="slide-text">
+            <h2>🔥 Diskon 30% Sepatu Terpopuler</h2>
+            <p>Dapatkan model Nike dan Adidas terbaru dengan harga spesial!
+
+
+            </p>
+            <a href="produk.html" class="btn-landing">Belanja Sekarang</a>
+        </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+        <div class="slide-text">
+            <h2>⭐ Koleksi Sepatu Premium</h2>
+            <p>Model stylish & kualitas terbaik, langsung dari brand resmi.
+
+
+            </p>
+            <a href="produk.html" class="btn-landing">Lihat Produk</a>
+        </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+        <div class="slide-text">
+            <h2>🚚 Pengiriman Cepat</h2>
+            <p>Dari Jakarta hingga pelosok negeri, pesanan sampai dengan aman!
+
+                
+            </p>
+            <a href="produk.html" class="btn-landing">Belanja Sekarang</a>
+        </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>©️ 2025 Toko Sepatu Online | Semua hak dilindungi</p>
+</footer>
+
+<!-- =========================== -->
+<!--       SCRIPT SLIDER        -->
+<!-- =========================== -->
+<script>
+let slides = document.querySelectorAll(".slide");
+let currentIndex = 0;
+
+const showSlide = (index) => {
+    slides.forEach((slide, i) => {
+        slide.classList.remove("active");
+        if (i === index) slide.classList.add("active");
+    });
+};
+
+document.querySelector(".prev").addEventListener("click", () => {
+    currentIndex = (currentIndex === 0) ? slides.length - 1 : currentIndex - 1;
+    showSlide(currentIndex);
+});
+
+document.querySelector(".next").addEventListener("click", () => {
+    currentIndex = (currentIndex === slides.length - 1) ? 0 : currentIndex + 1;
+    showSlide(currentIndex);
+});
+
+// Auto slide
+setInterval(() => {
+    currentIndex = (currentIndex === slides.length - 1) ? 0 : currentIndex + 1;
+    showSlide(currentIndex);
+}, 5000);
+</script>
+
+</body>
+</html>
